@@ -3,7 +3,7 @@
 # Hi there! 👋🏼 I'm Muhammad Abdullah
 ### AI/ML Trainer & Engineer • Data-Driven Solutions & Analytics
 
-3+ years of industry experience at NETSOL building production LLM applications, RAG pipelines, and enterprise Power BI solutions. A Computer Science graduate from COMSATS Lahore specializing in building intelligent AI systems and turning complex data into actionable insights while mentoring the next generation of AI practitioners.
+3+ years of industry experience at NETSOL building production LLM applications, RAG pipelines, and enterprise data analytics solutions. A Computer Science graduate from COMSATS Lahore specializing in building intelligent AI systems and turning complex data into actionable insights while mentoring the next generation of AI practitioners.
 </div>
 
 ## Experience
